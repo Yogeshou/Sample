@@ -1,11 +1,11 @@
 # Runtime dependencies only (installed into the container image).
 # Test tooling lives in requirements-dev.txt.
-fastapi==0.163.1
+fastapi==0.165.1
 starlette==1.10.0
-uvicorn==0.54.0
-sqlalchemy==2.1.9
-pydantic==2.14.3
+uvicorn==0.55.0
+sqlalchemy==2.1.10
+pydantic==2.14.4
 pyjwt==2.15.1
-bcrypt==5.0.0
-httpx==0.28.1
+bcrypt==5.1.0
+httpx==0.29.0
 anyio==4.16.0
